@@ -48,31 +48,31 @@ Below is a visually enhanced workflow diagram illustrating the MVC architecture 
 ```mermaid
 flowchart TD
     %% Client Side (View)
-    subgraph UI [🖥️ User Interface (View)]
-      A["👤 User Interaction<br/>(click, form submit)"]
-      B["📦 React Component<br/>(Dashboard/Home)"]
-      C["↗️ Axios API Request"]
+    subgraph UI [User Interface (View)]
+      A["User Interaction (click, form submit)"]
+      B["React Component (Dashboard/Home)"]
+      C["Axios API Request"]
       A --> B
       B --> C
     end
 
     %% Server Side
-    subgraph SERVER [🎛 Server (Controller & Model)]
-      D["🛠️ Express Controller<br/>(validate, route)"]
-      E["🗄️ Mongoose Model<br/>(CRUD operations)"]
-      F["💾 MongoDB Database"]
+    subgraph SERVER [Server (Controller & Model)]
+      D["Express Controller (validate, route)"]
+      E["Mongoose Model (CRUD operations)"]
+      F["MongoDB Database"]
       C --> D
       D --> E
       E --> F
       F --> E
       E --> D
-      D --> G["✅ JSON Response"]
+      D --> G["JSON Response"]
     end
 
     %% Return to Client
     G --> C
     C --> B
-    B --> H["🔄 UI Update<br/>(state change, re-render)"]
+    B --> H["UI Update (state change, re-render)"]
 
     %% Styling the Diagram
     classDef client fill:#E1F5FE,stroke:#0288D1,stroke-width:2px;
@@ -83,9 +83,6 @@ flowchart TD
     class D server;
     class E model;
 ```
-
----
-
 ## Detailed Components
 
 ### 🗄️ Models
