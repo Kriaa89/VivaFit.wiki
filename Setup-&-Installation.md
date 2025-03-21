@@ -110,4 +110,3 @@ Open your browser:
 - **Workflow Diagram:** The Mermaid diagram provides a high-level view of the installation process.
 - **Troubleshooting:** If you run into issues, double-check your environment variable configurations and verify that your MongoDB and Firebase credentials are correct.
 
-Happy coding and welcome to VivaFit!
