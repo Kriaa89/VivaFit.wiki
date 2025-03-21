@@ -1,4 +1,4 @@
-# Technical Architecture (MVC Pattern)
+## ### # Technical Architecture (MVC Pattern)
 
 This document explains the technical architecture of the VivaFit project using the Model-View-Controller (MVC) pattern. It outlines how our system separates concerns across data models, business logic controllers, and user interface views, ensuring maintainability, scalability, and clarity.
 
